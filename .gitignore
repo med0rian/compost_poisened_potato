@@ -7,3 +7,4 @@ run-server/
 .idea/
 *.iml
 bin/
+artwork/
