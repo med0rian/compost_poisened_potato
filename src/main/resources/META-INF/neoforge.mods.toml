@@ -1,4 +1,4 @@
-license="All Rights Reserved"
+license="MIT"
 
 [[mods]]
 modId="${mod_id}"
