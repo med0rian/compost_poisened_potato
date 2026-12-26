@@ -20,10 +20,11 @@ installation's `mods` folder. This is a mod, not a datapack.
 
 ## Building
 
-Install Java 25, set `JAVA_HOME` to its installation, and run
-`gradlew.bat build` from the project directory.
+Run `gradlew.bat build` from the project directory using Java 21 or newer.
+Gradle selects Java 25 for the build and downloads it if necessary.
 The NeoForge JAR is in `build\libs`, and the Fabric JAR is in
-`fabric\build\libs`. Build either separately with `gradlew.bat :build` or
+`fabric\build\libs`. Their filenames end in `-neoforge.jar` and `-fabric.jar`
+respectively. Build either separately with `gradlew.bat :build` or
 `gradlew.bat :fabric:build`.
 
 Run the in-game tests with `gradlew.bat :runGameTestServer` for NeoForge or

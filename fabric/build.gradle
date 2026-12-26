@@ -6,7 +6,7 @@ group = 'de.med0rian.compostpoisonouspotato'
 version = mod_version
 
 base {
-    archivesName = "${mod_id}-fabric"
+    archivesName = mod_id
 }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
@@ -36,6 +36,7 @@ processResources {
 }
 
 jar {
+    archiveClassifier = 'fabric'
     from(rootProject.file('LICENSE'))
 }
 
