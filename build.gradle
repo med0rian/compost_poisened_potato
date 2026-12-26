@@ -23,6 +23,9 @@ neoForge {
     version = neo_version
 
     runs {
+        client {
+            client()
+        }
         server {
             server()
             programArgument '--nogui'
@@ -50,6 +53,10 @@ processResources {
     filesMatching('META-INF/neoforge.mods.toml') {
         expand properties
     }
+}
+
+jar {
+    from('LICENSE')
 }
 
 tasks.withType(JavaCompile).configureEach {
