@@ -1,28 +1,27 @@
 # Compost Poisonous Potato
 
-Eine kleine NeoForge-Mod, die giftige Kartoffeln kompostierbar macht.
+A small NeoForge mod that makes poisonous potatoes compostable.
 
-- Minecraft Java Edition **26.3** und NeoForge **26.3.0.119**
-- Gleiche Kompostier-Chance wie bei normalen Kartoffeln: **65 %**. Ein leerer
-  Komposter erhält wie in Vanilla immer die erste Schicht.
-- Funktioniert auch mit automatischer Befüllung, etwa über Trichter.
+- Minecraft Java Edition **26.3** and NeoForge **26.3.0.119**
+- The same composting chance as regular potatoes: **65%**. As in vanilla,
+  an empty composter always gains its first layer.
+- Also works with automated input, such as hoppers.
 
 ## Installation
 
-Im Mehrspielerbetrieb muss die JAR sowohl auf dem NeoForge-Server als auch
-auf jedem Client im jeweiligen `mods`-Ordner liegen. Danach den Server und
-die Clients neu starten. Ohne Client-Mod kann beim Kompostieren zusätzlich
-das Essen der Kartoffel beginnen.
+For multiplayer, place the JAR in the `mods` folder of the NeoForge server
+and every client, then restart them. Without the client mod, composting a
+potato can also start the eating animation.
 
-Für Einzelspieler gehört die JAR in den `mods`-Ordner der NeoForge-Installation.
-Dies ist eine Mod, kein Datapack.
+For single-player, place the JAR in the NeoForge installation's `mods` folder.
+This is a mod, not a datapack.
 
-## Bauen
+## Building
 
-Java 25 installieren und im Projektordner `gradlew.bat build` ausführen.
-Die fertige JAR liegt anschließend in `build\libs`.
-Der In-Game-Test läuft mit `gradlew.bat runGameTestServer`.
+Install Java 25 and run `gradlew.bat build` from the project directory.
+The resulting JAR is in `build\libs`.
+Run the in-game test with `gradlew.bat runGameTestServer`.
 
-## Lizenz
+## License
 
-Alle Rechte vorbehalten.
+MIT License. See [LICENSE](LICENSE).
