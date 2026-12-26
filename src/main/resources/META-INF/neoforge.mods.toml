@@ -1,0 +1,23 @@
+license="All Rights Reserved"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="Compost Poisonous Potato"
+authors="med0rian"
+displayURL="https://github.com/med0rian/compost_poisened_potato"
+description='''Makes poisonous potatoes compostable like regular potatoes.'''
+
+[[dependencies.compost_poisonous_potato]]
+modId="neoforge"
+type="required"
+versionRange="[${neo_version},)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.compost_poisonous_potato]]
+modId="minecraft"
+type="required"
+versionRange="[${minecraft_version}]"
+ordering="NONE"
+side="BOTH"
