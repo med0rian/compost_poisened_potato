@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "Compost Poisonous Potato",
+  "description": "Makes poisonous potatoes compostable like regular potatoes.",
+  "authors": ["med0rian"],
+  "contact": {
+    "sources": "https://github.com/med0rian/compost_poisened_potato"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["de.med0rian.compostpoisonouspotato.CompostPoisonousPotato"]
+  },
+  "depends": {
+    "fabricloader": ">=${fabric_loader_version}",
+    "fabric-api": ">=${fabric_api_version}",
+    "minecraft": "${minecraft_version}",
+    "java": ">=25"
+  }
+}
